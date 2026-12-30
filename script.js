@@ -5,14 +5,12 @@ const nav = document.querySelector('.nav');
 
 navToggle.addEventListener('click', () => {
     navLinks.classList.toggle('active');
-    navToggle.classList.toggle('active');
 });
 
 // Close mobile menu when clicking a link
 document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
         navLinks.classList.remove('active');
-        navToggle.classList.remove('active');
     });
 });
 
@@ -20,7 +18,6 @@ document.querySelectorAll('.nav-links a').forEach(link => {
 document.addEventListener('click', (e) => {
     if (!nav.contains(e.target)) {
         navLinks.classList.remove('active');
-        navToggle.classList.remove('active');
     }
 });
 
