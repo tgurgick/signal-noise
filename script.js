@@ -41,7 +41,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // Navbar background on scroll
-let lastScroll = 0;
 window.addEventListener('scroll', () => {
     const currentScroll = window.pageYOffset;
 
@@ -50,8 +49,6 @@ window.addEventListener('scroll', () => {
     } else {
         nav.style.boxShadow = 'none';
     }
-
-    lastScroll = currentScroll;
 });
 
 // Intersection Observer for scroll animations
