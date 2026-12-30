@@ -98,8 +98,3 @@ window.addEventListener('scroll', () => {
         }
     });
 });
-
-// Prevent FOUC (Flash of Unstyled Content)
-document.addEventListener('DOMContentLoaded', () => {
-    document.body.style.visibility = 'visible';
-});
